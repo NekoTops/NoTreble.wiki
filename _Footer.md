@@ -1,6 +1,5 @@
 
-## Brought To You By _Bryte_
-## _**Members**_: 
+### Brought To You By _Bryte_
 - Joshua Yao
 - Trinh Tran
 - Jade Mitchell
